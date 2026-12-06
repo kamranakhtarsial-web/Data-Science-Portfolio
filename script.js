@@ -32,6 +32,11 @@ const PROJECT_CASE_STUDIES = {
         { label: 'Streamlit UI Workspaces', count: 4, max: 10 }
       ]
     },
+    gallery: [
+      { src: 'assets/anpr-scanner.png', caption: 'Plate Scanner (ANPR) — YOLOv8 + EasyOCR' },
+      { src: 'assets/anpr-violation.png', caption: 'Violation Studio — Speed Radar & Slip PNG' },
+      { src: 'assets/anpr-ledger.png', caption: 'E-Challan Ledger — KPIs & SQLite Audit' }
+    ],
     tags: ['Python', 'YOLOv8', 'EasyOCR', 'OpenCV', 'SQLite', 'Streamlit', 'Hugging Face']
   },
   'house-prices': {
@@ -408,6 +413,44 @@ document.addEventListener('DOMContentLoaded', () => {
     lead.className = 'modal-lead';
     lead.textContent = data.lead;
     modalBody.appendChild(lead);
+
+    if (data.gallery && data.gallery.length) {
+      const wrap = document.createElement('div');
+      wrap.className = 'modal-gallery-wrap';
+
+      const gHead = document.createElement('div');
+      gHead.className = 'modal-gallery-head';
+      const gh4 = document.createElement('h4');
+      gh4.textContent = 'Live Streamlit Command Center Previews';
+      const gNote = document.createElement('small');
+      gNote.className = 'section-note';
+      gNote.textContent = 'Click any screenshot to open full size';
+      gHead.append(gh4, gNote);
+      wrap.appendChild(gHead);
+
+      const galleryEl = document.createElement('div');
+      galleryEl.className = 'modal-gallery';
+      data.gallery.forEach((shot) => {
+        const link = document.createElement('a');
+        link.href = shot.src;
+        link.target = '_blank';
+        link.rel = 'noopener';
+
+        const fig = document.createElement('figure');
+        fig.className = 'modal-shot';
+        const img = document.createElement('img');
+        img.src = shot.src;
+        img.alt = shot.caption;
+        img.loading = 'lazy';
+        const cap = document.createElement('figcaption');
+        cap.textContent = shot.caption;
+        fig.append(img, cap);
+        link.appendChild(fig);
+        galleryEl.appendChild(link);
+      });
+      wrap.appendChild(galleryEl);
+      modalBody.appendChild(wrap);
+    }
 
     if (data.chart) {
       const chartPanel = document.createElement('div');
