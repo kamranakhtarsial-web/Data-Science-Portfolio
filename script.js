@@ -68,13 +68,18 @@ const PROJECT_CASE_STUDIES = {
       bars: [
         { label: 'Categorical Features', count: 43, max: 81 },
         { label: 'Numerical (Total)', count: 38, max: 81 },
-        { label: 'Features w/ Nulls', count: 18, max: 81 },
+        { label: 'Features w/ Nulls', count: 19, max: 81 },
         { label: 'Discrete Numerical', count: 17, max: 81 },
         { label: 'Continuous Numerical', count: 16, max: 81 },
         { label: 'Temporal Columns', count: 4, max: 81 }
       ]
     },
-    tags: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'JupyterLab', 'ydata_profiling']
+    gallery: [
+      { src: 'assets/eda-missingness.png', caption: 'Dataset Architecture & Missingness Impact' },
+      { src: 'assets/eda-numerical.png', caption: 'Temporal Trends & np.log Skew Analysis' },
+      { src: 'assets/eda-categorical.png', caption: 'Neighborhood Prices & Top 15 Correlations' }
+    ],
+    tags: ['Python', 'Pandas', 'NumPy', 'Altair', 'Streamlit', 'JupyterLab', 'ydata_profiling']
   },
   'car-purchasing': {
     eyebrow: '03 / DATABASE APPLICATION',
