@@ -1,6 +1,41 @@
 const PROJECT_CASE_STUDIES = {
+  'anpr-echallan': {
+    eyebrow: '01 / COMPUTER VISION & AI SYSTEM',
+    title: 'ANPR & Automated Traffic E-Challan',
+    repo: 'https://github.com/kamranakhtarsial-web/number-plate-detection',
+    lead: 'An end-to-end Automatic Number Plate Recognition and automated traffic violation enforcement platform powered by YOLOv8, CLAHE-enhanced EasyOCR, multi-frame IoU vehicle tracking, SQLite registry & cooldown deduplication, printable E-Challan slip generation, and a 4-tab Streamlit Command Center.',
+    panels: [
+      {
+        heading: 'Computer Vision & OCR Pipeline',
+        items: [
+          'Two-stage detection: YOLOv8 localizes license plates (and tracks vehicles in video via yolov8n.pt) before running OCR.',
+          'Adaptive preprocessing upscales crops under 80 px (2x–4x bicubic), applies bilateral denoising, and boosts contrast via CLAHE.',
+          'Fast-path dual-pass EasyOCR returns early on grayscale confidence >= 0.75 and falls back to CLAHE with strict alphanumeric filtering.'
+        ]
+      },
+      {
+        heading: 'Rule Engine, SQLite & Streamlit UX',
+        items: [
+          'Evaluates Overspeed (Line A/B speed estimation), Red-Light (HSV signal detection), Wrong-Way, and No-Parking dwell via rules.json.',
+          'Prevents duplicate tickets with per-track violation sets + 60s SQLite cooldown and normalizes plates for owner lookup.',
+          'Renders 920x560 E-Challan PNG slips with evidence photos, dispatches SMTP/simulated alerts, and runs in a dark-themed Streamlit UI.'
+        ]
+      }
+    ],
+    chart: {
+      title: 'Verified Pipeline Benchmarks & System Coverage',
+      note: 'Tested on car.jpg (MYPL8S) & multi-scene traffic dataset',
+      bars: [
+        { label: 'YOLOv8 Plate Detection (%)', count: 95, max: 100 },
+        { label: 'EasyOCR Readability (%)', count: 95, max: 100 },
+        { label: 'Automated Traffic Rules', count: 6, max: 10 },
+        { label: 'Streamlit UI Workspaces', count: 4, max: 10 }
+      ]
+    },
+    tags: ['Python', 'YOLOv8', 'EasyOCR', 'OpenCV', 'SQLite', 'Streamlit', 'Hugging Face']
+  },
   'house-prices': {
-    eyebrow: '01 / EXPLORATORY DATA ANALYSIS',
+    eyebrow: '02 / EXPLORATORY DATA ANALYSIS',
     title: 'House Price Prediction — EDA',
     repo: 'https://github.com/kamranakhtarsial-web/house-prices-eda',
     lead: 'Step 1 of the data science lifecycle on residential property records (1,460 rows × 81 columns), mapping missingness, temporal patterns, feature distributions, log-transformed skew, and categorical impact on SalePrice.',
@@ -37,7 +72,7 @@ const PROJECT_CASE_STUDIES = {
     tags: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'JupyterLab', 'ydata_profiling']
   },
   'car-purchasing': {
-    eyebrow: '02 / DATABASE APPLICATION',
+    eyebrow: '03 / DATABASE APPLICATION',
     title: 'Car Purchasing & Manufacturing',
     repo: 'https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App',
     lead: 'A database-driven web application designed in MySQL and PHP to store, query, and aggregate vehicle specifications, price distributions, and manufacturing transaction records.',
@@ -60,7 +95,7 @@ const PROJECT_CASE_STUDIES = {
     tags: ['PHP', 'MySQL', '3NF Schema', 'SQL Indexing', 'Git & GitHub']
   },
   'patient-records': {
-    eyebrow: '03 / HEALTHCARE SYSTEM',
+    eyebrow: '04 / HEALTHCARE SYSTEM',
     title: 'Patient Records & Scheduling',
     repo: 'https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System',
     lead: 'A MySQL-backed healthcare management system engineered to track patient flow, appointment frequency, and operational scheduling metrics while safeguarding sensitive records.',

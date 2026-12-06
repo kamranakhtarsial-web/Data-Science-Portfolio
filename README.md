@@ -29,7 +29,7 @@ A modern, responsive personal portfolio built with semantic HTML5, token-driven 
 | :--- | :--- |
 | **🎨 Dual Theme System** | Seamless **Light** *(royal blue & warm white)* and **Dark** *(midnight navy, electric periwinkle & champagne)* palettes via CSS custom properties, persisted in `localStorage` with zero-FOUC startup script. |
 | **🕸️ Interactive Hero** | Theme-reactive HTML5 `<canvas>` particle network, animated SVG orbit/circuit graphics, and 3D pointer-tilt portrait frame—fully honoring `prefers-reduced-motion`. |
-| **🗂️ Filterable Projects & Case Studies** | Category filtering (`All`, `Data Science & EDA`, `Database & Web`) paired with accessible case-study modals and a visual **81-column feature architecture chart** for the House Prices EDA project. |
+| **🗂️ Filterable Projects & Case Studies** | Category filtering (`All`, `Data Science & AI`, `Database & Web`) paired with accessible case-study modals, pipeline benchmarks for ANPR & E-Challan, and an **81-column feature architecture chart** for House Prices EDA. |
 | **⚡ Recruiter-Ready UX** | One-click email copy with toast confirmation, direct `mailto:` and WhatsApp links, downloadable `Kamran_CV.pdf`, active section scroll-spy, and top reading progress bar. |
 | **♿ Accessibility & SEO** | Skip-to-content link, keyboard-accessible modal (`Escape` & focus restoration), semantic landmarks, Open Graph / Twitter Card metadata, and an inline SVG favicon. |
 
@@ -39,9 +39,10 @@ A modern, responsive personal portfolio built with semantic HTML5, token-driven 
 
 | # | Project | Focus & Highlights | Repository |
 | :---: | :--- | :--- | :--- |
-| **01** | **House Price Prediction — EDA** | Structured EDA on `1,460` rows × `81` columns: mapped `18` null features vs. `SalePrice`, analyzed `38` numerical (`17` discrete, `16` continuous, `4` temporal) and `43` categorical features, applied `np.log` skewness inspection, and exported a `ydata_profiling` report. | [View Repo →](https://github.com/kamranakhtarsial-web/house-prices-eda) |
-| **02** | **Car Purchasing & Manufacturing** | Database-driven PHP & MySQL web app structured in **3NF** with foreign keys and SQL indexes for vehicle pricing, specifications, and transaction queries. | [View Repo →](https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App) |
-| **03** | **Patient Records & Scheduling** | Healthcare appointment & patient flow management system in **MySQL / PHP** featuring **3NF** integrity constraints, search queries, and strict server-side validation. | [View Repo →](https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System) |
+| **01** | **ANPR & Automated E-Challan** | End-to-end computer vision & traffic enforcement pipeline using **YOLOv8**, **CLAHE-enhanced EasyOCR**, IoU tracking, **SQLite** registry & cooldowns, printable `920×560` PNG slips, and a 4-tab **Streamlit** Command Center. | [View Repo →](https://github.com/kamranakhtarsial-web/number-plate-detection) |
+| **02** | **House Price Prediction — EDA** | Structured EDA on `1,460` rows × `81` columns: mapped `18` null features vs. `SalePrice`, analyzed `38` numerical (`17` discrete, `16` continuous, `4` temporal) and `43` categorical features, applied `np.log` skewness inspection, and exported a `ydata_profiling` report. | [View Repo →](https://github.com/kamranakhtarsial-web/house-prices-eda) |
+| **03** | **Car Purchasing & Manufacturing** | Database-driven PHP & MySQL web app structured in **3NF** with foreign keys and SQL indexes for vehicle pricing, specifications, and transaction queries. | [View Repo →](https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App) |
+| **04** | **Patient Records & Scheduling** | Healthcare appointment & patient flow management system in **MySQL / PHP** featuring **3NF** integrity constraints, search queries, and strict server-side validation. | [View Repo →](https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System) |
 
 ---
 

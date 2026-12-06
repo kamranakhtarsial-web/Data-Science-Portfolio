@@ -27,6 +27,7 @@
   --tag-bg: rgba(40, 85, 184, .06);
   --tag-border: rgba(40, 85, 184, .16);
   --art-eda: radial-gradient(ellipse at 30% 25%, rgba(40, 85, 184, .14), transparent 62%), linear-gradient(145deg, #e7eefc, #f6f9ff);
+  --art-anpr: radial-gradient(ellipse at 70% 25%, rgba(189, 156, 80, .16), transparent 60%), radial-gradient(ellipse at 25% 75%, rgba(40, 85, 184, .14), transparent 60%), linear-gradient(145deg, #e8effc, #f7f9ff);
   --art-car: radial-gradient(ellipse at center, rgba(40, 85, 184, .12), transparent 60%), linear-gradient(145deg, #e9effb, #f6f8fd);
   --art-health: radial-gradient(ellipse at center, rgba(218, 185, 111, .22), transparent 60%), linear-gradient(145deg, #f6f1e4, #f8f9fc);
   --art-grid-line: rgba(47, 74, 124, .075);
@@ -68,6 +69,7 @@
   --tag-bg: rgba(140, 167, 255, .09);
   --tag-border: rgba(140, 167, 255, .22);
   --art-eda: radial-gradient(ellipse at 30% 25%, rgba(140, 167, 255, .18), transparent 62%), linear-gradient(145deg, #0d1729, #09101d);
+  --art-anpr: radial-gradient(ellipse at 70% 25%, rgba(243, 200, 121, .14), transparent 58%), radial-gradient(ellipse at 25% 75%, rgba(140, 167, 255, .18), transparent 60%), linear-gradient(145deg, #0e182b, #080e1a);
   --art-car: radial-gradient(ellipse at center, rgba(140, 167, 255, .14), transparent 60%), linear-gradient(145deg, #0e1828, #0a101b);
   --art-health: radial-gradient(ellipse at center, rgba(243, 200, 121, .16), transparent 60%), linear-gradient(145deg, #161826, #0b101b);
   --art-grid-line: rgba(196, 224, 241, .055);
@@ -698,6 +700,7 @@ code {
 }
 .project-featured .project-art { height: 260px; margin-bottom: 0; }
 .eda-art { background: var(--art-eda); }
+.anpr-art { background: var(--art-anpr); }
 .car-art { background: var(--art-car); }
 .health-art { background: var(--art-health); color: var(--gold); }
 
