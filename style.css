@@ -699,6 +699,7 @@ code {
   color: var(--accent);
 }
 .project-featured .project-art { height: 260px; margin-bottom: 0; }
+.project-card:not(.project-featured) .project-art--photo { height: 225px; }
 .eda-art { background: var(--art-eda); }
 .anpr-art { background: var(--art-anpr); }
 .project-art--photo { padding: 0; }
@@ -1318,7 +1319,8 @@ code {
   .degree-card { grid-template-columns: 46px minmax(0, 1fr); gap: 14px; padding: 20px 16px; }
   .degree-icon { width: 44px; height: 44px; font-size: 19px; }
   .cert-card { min-height: 0; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 2px 10px; padding: 16px; }
-  .cert-card i { grid-row: span 2; margin: 2px 0 0; }
+  .cert-card > i { grid-row: span 3; margin: 2px 0 0; }
+  .cert-card .cert-verify { grid-column: 2; }
 
   .contact-section { padding-block: 64px; }
   .contact-inner { align-items: flex-start; flex-direction: column; gap: 26px; }

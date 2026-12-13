@@ -85,47 +85,80 @@ const PROJECT_CASE_STUDIES = {
     eyebrow: '03 / DATABASE APPLICATION',
     title: 'Car Purchasing & Manufacturing',
     repo: 'https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App',
-    lead: 'A database-driven web application designed in MySQL and PHP to store, query, and aggregate vehicle specifications, price distributions, and manufacturing transaction records.',
+    lead: 'AutoHub — a full-stack PHP 8+ & MySQL dealership, manufacturing lifecycle, and workshop maintenance platform featuring smart PKR budget matching, multi-angle vehicle galleries, printable ADMS sales receipts, and 3NF relational databases.',
     panels: [
       {
-        heading: 'Database Architecture',
+        heading: 'Database Architecture & Smart Search',
         items: [
-          'Structured relational tables in Third Normal Form (3NF) to eliminate redundancy and enforce referential integrity.',
-          'Configured foreign keys and targeted SQL indexes to optimize query execution and dataset aggregations.'
+          'Structured adms_db and car_maintenance in Third Normal Form (3NF) with foreign keys and SQL indexes across brand_list, car_type_list, model_list, vehicle_list, and transaction_list.',
+          'Built a Smart PKR Budget Search engine supporting raw numbers or Lac/Crore shorthand with Exact Match and ±25% related vehicle ranking.'
         ]
       },
       {
-        heading: 'Engineering & Workflow',
+        heading: 'ADMS & Maintenance Operations',
         items: [
-          'Built structured retrieval queries across pricing tiers, vehicle models, and market transactions.',
-          'Managed code iterations and schema scripts cleanly using Git and GitHub version control.'
+          'Engineered an AdminLTE Dealer Management System (ADMS) for serialized vehicle inventory, PKR sales reporting, and printable customer receipts.',
+          'Integrated an AutoCare Maintenance Portal with service package pricing, booking scheduling, and live email/phone status tracking.'
         ]
       }
     ],
-    tags: ['PHP', 'MySQL', '3NF Schema', 'SQL Indexing', 'Git & GitHub']
+    chart: {
+      title: 'Live Inventory & Catalog Coverage (adms_db)',
+      note: 'Verified from AutoHub ADMS Dashboard & SQL Schema',
+      bars: [
+        { label: 'Active Automotive Brands', count: 17, max: 20 },
+        { label: 'Configured Car Models', count: 10, max: 20 },
+        { label: 'Vehicle Body Types', count: 9, max: 20 },
+        { label: 'Available Showroom Units', count: 8, max: 20 }
+      ]
+    },
+    galleryTitle: 'AutoHub Showroom & ADMS Previews',
+    gallery: [
+      { src: 'assets/car-showroom.png', caption: 'Showroom Landing — Motion Hero & Smart PKR Search' },
+      { src: 'assets/car-inventory.png', caption: 'Inventory Grid — Multi-Angle (Ext / Int / Side) Views' },
+      { src: 'assets/car-adms.png', caption: 'ADMS Admin Console — KPIs & PKR Sales Ledger' }
+    ],
+    tags: ['PHP 8+', 'MySQL', 'Bootstrap 5', '3NF Schema', 'ADMS', 'Motion.dev']
   },
   'patient-records': {
     eyebrow: '04 / HEALTHCARE SYSTEM',
     title: 'Patient Records & Scheduling',
     repo: 'https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System',
-    lead: 'A MySQL-backed healthcare management system engineered to track patient flow, appointment frequency, and operational scheduling metrics while safeguarding sensitive records.',
+    lead: 'MedCare Clinic — a full-stack PHP 8 & MySQL healthcare system connecting patients, physicians, and clinic administrators through a public specialist directory, smart booking modals, and dedicated role-based portals.',
     panels: [
       {
-        heading: 'Data Integrity & Security',
+        heading: 'Security, Integrity & RBAC',
         items: [
-          'Designed 3NF relational tables with constraints to prevent concurrency conflicts and duplicate bookings.',
-          'Implemented strict server-side validation and error-handling routines to protect patient data quality.'
+          'Designed an InnoDB utf8mb4 schema across 13 normalized tables (doctor.sql) with 100% mysqli prepared statements.',
+          'Enforced bcrypt password hashing, role guards (Admin, Doctor, Patient), CSRF tokens on POST actions, XSS escaping, and verified image uploads.'
         ]
       },
       {
-        heading: 'Query & Scheduling Logic',
+        heading: 'Portals & Scheduling Analytics',
         items: [
-          'Built backend SQL search, multi-table retrieval queries, and automated scheduling aggregation.',
-          'Structured records to surface appointment frequency and operational tracking metrics.'
+          'Built a searchable Doctors Directory with dependent department-doctor booking modals and real-time patient portal booking history.',
+          'Created Admin and Doctor dashboards with live appointment KPIs, schedule management, and Chart.js department analytics.'
         ]
       }
     ],
-    tags: ['MySQL', 'SQL', '3NF', 'Server-Side Validation', 'PHP']
+    chart: {
+      title: 'Platform Schema & Live Clinic Operations (doctor.sql)',
+      note: 'Verified from MedCare Admin Dashboard & Database',
+      bars: [
+        { label: 'Normalized 3NF Tables', count: 13, max: 15 },
+        { label: 'Scheduled Appointments', count: 8, max: 15 },
+        { label: 'Active Specialists', count: 7, max: 15 },
+        { label: 'Medical Departments', count: 6, max: 15 },
+        { label: 'Partner Hospitals', count: 4, max: 15 }
+      ]
+    },
+    galleryTitle: 'MedCare Clinic & Admin Portal Previews',
+    gallery: [
+      { src: 'assets/doctor-home.png', caption: 'Public Clinic Portal — Hero & Specialist Quick Search' },
+      { src: 'assets/doctor-directory.png', caption: 'Doctors Directory — Multi-Filter Search & Booking' },
+      { src: 'assets/doctor-dashboard.png', caption: 'Admin Dashboard — KPIs & Chart.js Department Breakdown' }
+    ],
+    tags: ['PHP 8', 'MySQL', '3NF Schema', 'Chart.js', 'Prepared SQL', 'RBAC & CSRF']
   }
 };
 
@@ -426,7 +459,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const gHead = document.createElement('div');
       gHead.className = 'modal-gallery-head';
       const gh4 = document.createElement('h4');
-      gh4.textContent = 'Live Streamlit Command Center Previews';
+      gh4.textContent = data.galleryTitle || 'Live Streamlit Command Center Previews';
       const gNote = document.createElement('small');
       gNote.className = 'section-note';
       gNote.textContent = 'Click any screenshot to open full size';

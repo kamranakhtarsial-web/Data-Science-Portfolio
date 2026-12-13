@@ -41,8 +41,8 @@ A modern, responsive personal portfolio built with semantic HTML5, token-driven 
 | :---: | :--- | :--- | :--- |
 | **01** | **ANPR & Automated E-Challan** | End-to-end computer vision & traffic enforcement pipeline using **YOLOv8**, **CLAHE-enhanced EasyOCR**, IoU tracking, **SQLite** registry & cooldowns, printable `920×560` PNG slips, and a 4-tab **Streamlit** Command Center. | [View Repo →](https://github.com/kamranakhtarsial-web/number-plate-detection) |
 | **02** | **House Price Prediction — EDA** | Structured EDA on `1,460` rows × `81` columns with an interactive **Streamlit + Altair** dashboard (`app.py`): mapped missingness vs. `SalePrice`, analyzed `38` numerical (`17` discrete, `16` continuous, `4` temporal) and `43` categorical features, applied `np.log` skewness inspection, and exported a `ydata_profiling` report. | [View Repo →](https://github.com/kamranakhtarsial-web/house-prices-eda) |
-| **03** | **Car Purchasing & Manufacturing** | Database-driven PHP & MySQL web app structured in **3NF** with foreign keys and SQL indexes for vehicle pricing, specifications, and transaction queries. | [View Repo →](https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App) |
-| **04** | **Patient Records & Scheduling** | Healthcare appointment & patient flow management system in **MySQL / PHP** featuring **3NF** integrity constraints, search queries, and strict server-side validation. | [View Repo →](https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System) |
+| **03** | **Car Purchasing & Manufacturing** | Full-stack PHP 8+ & MySQL dealership & maintenance platform (**AutoHub**) in **3NF** with smart PKR budget search, multi-angle galleries, and an **ADMS** admin console. | [View Repo →](https://github.com/kamranakhtarsial-web/Car-Purchasing-And-Manufacturing-Web-App) |
+| **04** | **Patient Records & Scheduling** | Full-stack PHP 8 & MySQL healthcare platform (**MedCare Clinic**) across **13** 3NF tables with specialist search, booking modals, RBAC portals, and **Chart.js** analytics. | [View Repo →](https://github.com/kamranakhtarsial-web/Online-Doctor-Appointment-System) |
 
 ---
 
@@ -51,7 +51,7 @@ A modern, responsive personal portfolio built with semantic HTML5, token-driven 
 * **Data Science Intern — SYNTECXHUB (Remote · May 2026 – Jun 2026)**
   Built multi-source data cleaning pipelines (`Pandas`, `NumPy`), trained and tuned supervised Classification and Regression models (`Scikit-Learn`), created EDA visual dashboards (`Matplotlib`, `Seaborn`), and applied `StandardScaler` & correlation analysis. → [Internship Repository](https://github.com/kamranakhtarsial-web/Kamran-Syntecxhub_Data_Science-)
 * **Bachelor of Science in Information Technology (BS IT)** — *Government College University Faisalabad* (Graduated Sep 2025 · **CGPA 3.48 / 4.00**)
-* **Certifications:** *AI Essentials* (InaraX · Dec 2026 · [Verify `INX-8CE1-9DD7-22E4`](https://inarax.ai/verify/8CE1-9DD7-22E4)) · *AI Fundamentals* (Cisco Networking Academy) · *Introduction to Data Science* (Cisco Networking Academy) · *Data Science Internship Certificate* (SYNTECXHUB)
+* **Certifications:** *AI Essentials* (InaraX · Dec 2026 · [Verify `INX-8CE1-9DD7-22E4`](https://inarax.ai/verify/8CE1-9DD7-22E4)) · *AI Fundamentals* (Cisco Networking Academy · Apr 2026 · [Verify on Credly](https://www.credly.com/badges/8bc7fc4d-724a-4365-8b21-ddac7617539e)) · *Introduction to Data Science* (Cisco Networking Academy · Jul 2026 · [Verify on Credly](https://www.credly.com/badges/845a094f-3bf7-4143-beb6-b139b02025e7)) · *Data Science Internship Certificate* (SYNTECXHUB · Jun 2026 · [Verify `SH07DSN0wv81w0cg`](https://www.syntecxhub.com/certificate/SH07DSN0wv81w0cg))
 
 ---
 
